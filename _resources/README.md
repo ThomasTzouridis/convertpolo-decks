@@ -1,5 +1,7 @@
 # ConvertPolo deck resources (pulled 2026-10-09 from convertpolo.com, full resolution)
 
+**Private repo, public links (HARD RULE, Thomas 2026-12-23):** the GitHub repo is always private, the deck links always open for anyone without a login. Needs GitHub Pro on `ThomasTzouridis`. Steps and current status per repo: `Desktop\Presentations\README.md`, section "Private repo, public links".
+
 Use these instead of the small grayscale cutouts in assets/team.
 
 ## Best picks
